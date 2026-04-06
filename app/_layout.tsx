@@ -15,6 +15,16 @@ export default function RootLayout() {
   return (
     <ThemeProvider value={colorScheme === 'dark' ? DarkTheme : DefaultTheme}>
       <Stack>
+        <Stack.Screen name="splash" options={{ headerShown: false }} />
+        <Stack.Screen name="start" options={{ headerShown: false }} />
+        <Stack.Screen name="login" options={{ headerShown: false }} />
+        <Stack.Screen name="signup" options={{ headerShown: false }} />
+        <Stack.Screen name="admin1" options={{ headerShown: false }} />
+        <Stack.Screen name="admin2" options={{ headerShown: false }} />
+        <Stack.Screen name="admin3" options={{ headerShown: false }} />
+        <Stack.Screen name="detailmenu" options={{ headerShown: false }} />
+        <Stack.Screen name="strukbayar" options={{ headerShown: false }} />
+        <Stack.Screen name="menunggu" options={{ headerShown: false }} />
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="modal" options={{ presentation: 'modal', title: 'Modal' }} />
       </Stack>
